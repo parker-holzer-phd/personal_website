@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
-const routes = ['/', '/about/', '/resume/', '/projects/', '/projects/statistical-modeling/', '/blog/', '/blog/reading-a-residual-plot/', '/publications/', '/contact/', '/404.html'];
+const routes = ['/', '/about/', '/resume/', '/projects/', '/projects/grocery-inflation-indicator/', '/projects/statistical-modeling/', '/blog/', '/blog/reading-a-residual-plot/', '/publications/', '/contact/', '/404.html'];
 
 test('core pages are accessible at desktop and mobile sizes without overflow', async ({ page }) => {
   test.setTimeout(120_000);
@@ -68,7 +68,7 @@ test('mobile menu supports keyboard and escape; skip link focuses main', async (
 test('search, topic, category, and tag filters work, including empty states', async ({ page }) => {
   await page.goto('/projects/');
   await page.getByRole('button', { name: 'Statistics', exact: true }).click();
-  await expect(page.locator('[data-filter-item]:visible')).toHaveCount(4);
+  await expect(page.locator('[data-filter-item]:visible')).toHaveCount(5);
   await page.getByRole('button', { name: 'All projects', exact: true }).click();
   await page.getByRole('searchbox').fill('safe');
   await expect(page.locator('[data-filter-item]:visible')).toHaveCount(1);
@@ -103,7 +103,7 @@ test('navigation and content remain available without JavaScript', async ({ brow
   const page = await context.newPage();
   await page.goto('http://127.0.0.1:4321/projects/');
   await expect(page.getByRole('navigation', { name: 'Main navigation' })).toBeVisible();
-  await expect(page.locator('[data-filter-item]')).toHaveCount(10);
+  await expect(page.locator('[data-filter-item]')).toHaveCount(11);
   await expect(page.locator('[data-filter-controls]')).toBeHidden();
   await context.close();
 });
@@ -146,8 +146,8 @@ test('portfolio and research show sourced images and remove the retired project'
   await page.goto('/');
   await expect(page.locator('h1')).toHaveText('Building High-Integrity AI');
   await page.goto('/projects/');
-  await expect(page.locator('.project-card')).toHaveCount(10);
-  await expect(page.locator('.project-card img')).toHaveCount(10);
+  await expect(page.locator('.project-card')).toHaveCount(11);
+  await expect(page.locator('.project-card img')).toHaveCount(11);
   await expect(page.locator('main')).not.toContainText('RepIQ');
   const retired = await request.get('/projects/repiq/');
   expect(retired.status()).toBe(404);

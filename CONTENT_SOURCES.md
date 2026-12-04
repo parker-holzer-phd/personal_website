@@ -53,3 +53,9 @@ Original PNGs were converted to local WebP assets without changing their plotted
 - Pregnancy-loss pathology uses the publisher’s original [Figure 5](https://link.springer.com/article/10.1007/s43032-023-01344-3/figures/5), a density plot across gestational ages. The article is open access under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the caption credits Thompson, Holzer & Kliman (2024), links the source, and identifies resizing. The underlying figure data is unchanged.
 
 The Etsy link is owner-supplied. No product photos, prices, stock status, or product descriptions were inferred because the shop could not be inspected through the available web reader.
+
+## December 4, 2026 grocery inflation project
+
+The owner requested the addition of [grocery_inflation_indicator](https://github.com/parker-holzer-phd/grocery_inflation_indicator) and supplied `FoodExploration/figures/bananas_eggs_inflation.png`. The repository's [README](https://github.com/parker-holzer-phd/grocery_inflation_indicator/blob/main/README.md), read on December 4, 2026, supplies the methodology and dated historical results: 27 retained products, banana MAE of 3.462 percentage points, and egg MAE of 20.516 percentage points. These results are described as retrospective, with the repository's sensitivity and reproducibility limits retained.
+
+The supplied 3876 × 2988 PNG was resized proportionally to 2000 × 1542 and converted to `public/images/projects/grocery-inflation.webp`. Both panels, their separate vertical scales, legends, axes, and source note remain visible. The source PNG was left unchanged. Generated figures are excluded from the GitHub repository, so the image-source link points to the project rather than an unavailable image URL.
