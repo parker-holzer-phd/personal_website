@@ -98,9 +98,11 @@ sample: false
 
 Optional fields: `updatedDate`, `image` (under `/images/`), and `imageAlt`. Categories may include Artificial Intelligence, Statistics, Software Development, Mathematics, Science, and Personal; filters are generated from published content. Project search matches titles, descriptions, tags, and technologies. Article search matches titles, descriptions, tags, and categories. Category/topic filters, tag filters, and search combine.
 
+For writing published elsewhere, add `externalUrl` (an HTTP(S) URL) and `externalSource` (for example, `LinkedIn`). The card title and “Read on” link go directly to that URL, and the source replaces the local reading-time estimate. External entries appear in the Blog, homepage Recent writing section, and RSS, without generating a local article page. Use the original publication date. The owner's December 16, 2026 LinkedIn article is the first published external entry.
+
 Use fenced code blocks with a language (`python`, `r`, `ts`, etc.) for syntax highlighting. Inline math uses `$...$`; display math uses `$$` on separate lines. KaTeX CSS/fonts ship locally. Markdown images scale to their text column; add alternative text between `![` and `]`. No MDX installation is needed for this MVP.
 
-`draft: true` entries are excluded from **all** listings, direct article routes, homepage cards, RSS, and sitemap, even in local development. The example neural-network article intentionally remains a draft. Three published **sample** notes demonstrate the design; replace or delete them before launch. Sample notes are excluded from RSS and the homepage, and marked `noindex` even when the rest of the site is indexable. The homepage currently features real research publications instead of sample blog notes. RSS becomes useful when you add real, published, `sample: false` writing.
+`draft: true` entries are excluded from **all** listings, direct article routes, homepage cards, RSS, and sitemap, even in local development. The example neural-network article intentionally remains a draft. Three published **sample** notes demonstrate the design; replace or delete them before launch. Sample notes are excluded from RSS and the homepage, and marked `noindex` even when the rest of the site is indexable. The homepage features real research publications and published, `sample: false` writing; the latter is also included in RSS.
 
 ## Add a publication
 

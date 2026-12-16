@@ -3,7 +3,7 @@ import { render, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { publishedPosts, formatDate, readingTime } from '../../lib/content';
 import { site } from '../../config';
-export async function getStaticPaths() { return (await publishedPosts()).map((post) => ({ params: { slug: post.id }, props: { post } })); }
+export async function getStaticPaths() { return (await publishedPosts()).filter((post) => !post.data.externalUrl).map((post) => ({ params: { slug: post.id }, props: { post } })); }
 interface Props { post: CollectionEntry<'blog'>; }
 const { post } = Astro.props; const { Content, headings } = await render(post);
 const data = post.data;

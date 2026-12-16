@@ -15,7 +15,7 @@ const common = {
 };
 const blog = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
-  schema: z.object({ ...common, pubDate: z.coerce.date(), updatedDate: z.coerce.date().optional(), category: z.string(), image: localImage.optional(), imageAlt: z.string().optional() }),
+  schema: z.object({ ...common, pubDate: z.coerce.date(), updatedDate: z.coerce.date().optional(), category: z.string(), image: localImage.optional(), imageAlt: z.string().optional(), externalUrl: httpUrl.optional(), externalSource: z.string().optional() }),
 });
 const projects = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/projects' }),

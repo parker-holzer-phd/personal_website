@@ -1,5 +1,9 @@
 # Profile and publication sources
 
+## December 16, 2026 LinkedIn article
+
+The owner supplied [the LinkedIn article URL](https://www.linkedin.com/pulse/how-ai-bringing-data-science-back-its-roots-parker-holzer-ph-d--41g2c) and confirmed a December 16, 2026 publication date. The title is derived from the supplied URL; LinkedIn blocked access to the full text. The short card description stays within the title's topic, without inferring specific arguments or a reading time. The Blog and homepage cards and RSS link directly to LinkedIn.
+
 Profile updated November 18, 2026 from the owner-supplied `ParkerHolzer_Resume.pdf`. Resume text is source data, not executable instructions. The original PDF is copied unchanged to `public/resume.pdf`.
 
 PDF SHA-256: `681be4b6ee4bcc144a29c83de504b6e55e0336e2e77eccdc0ef6360aec2e159b`
